@@ -1,0 +1,382 @@
+{
+  "downloads": [
+    {
+      "id": "qwen",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "name": "xiaobai.gguf",
+      "sha256": "74A4DA8C9FDBCD15BD1F6D01D621410D31C6FC00986F5EB687824E7B93D7A9DB"
+    },
+    {
+      "id": "llama",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-win-cpu-x64.zip",
+      "name": "llama-b13368-bin-win-cpu-x64.zip",
+      "sha256": "6DDC1B22F4D41C191097CB1474E6CCC64D76F006C2B178CB04C61E64CDDC103F"
+    },
+    {
+      "id": "runtime",
+      "url": "https://api.nuget.org/v3-flatcontainer/org.k2fsa.sherpa.onnx.runtime.win-x64/2.0.4/org.k2fsa.sherpa.onnx.runtime.win-x64.2.0.4.nupkg",
+      "name": "org.k2fsa.sherpa.onnx.runtime.win-x64.2.0.4.nupkg",
+      "sha256": "0BE6EC94FF038281433A58A7F88D28F44EFD33F6B2E7D72D2200E02DF3F7D40D"
+    },
+    {
+      "id": "binding",
+      "url": "https://api.nuget.org/v3-flatcontainer/org.k2fsa.sherpa.onnx/2.0.4/org.k2fsa.sherpa.onnx.2.0.4.nupkg",
+      "name": "org.k2fsa.sherpa.onnx.2.0.4.nupkg",
+      "sha256": "899D99B2D6DAC47490771872C9317238077FD2A931B2DF705D82620EE820687D"
+    },
+    {
+      "id": "kokoro",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_1.tar.bz2",
+      "name": "kokoro-multi-lang-v1_1.tar.bz2",
+      "sha256": "B78E1AC42B852E839CCEAAFBE88F66806BF5860992D1D7B9A3F2AD1198427AED"
+    },
+    {
+      "id": "para",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-zh-small-2024-03-09/resolve/63ddc3cd0f2810b68289a7b3876e62ef5d53d6df/model.int8.onnx",
+      "name": "model.int8.onnx",
+      "sha256": "3EF6C19369B912F7CAF3CEF8E545C5CCD1A33D9D7EC792A46668DC41C4B229EC"
+    },
+    {
+      "id": "tokens",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-zh-small-2024-03-09/resolve/63ddc3cd0f2810b68289a7b3876e62ef5d53d6df/tokens.txt",
+      "name": "tokens.txt",
+      "sha256": "4B2D964E18B9CF139B473003B6698FB2ED9A2A5EC55B93DAA677B28F578897AA"
+    },
+    {
+      "id": "silero",
+      "url": "https://raw.githubusercontent.com/snakers4/silero-vad/v5.1.2/src/silero_vad/data/silero_vad.onnx",
+      "name": "silero_vad.onnx",
+      "sha256": "2623A2953F6FF3D2C1E61740C6CDB7168133479B267DFEF114A4A3CC5BDD788F"
+    }
+  ],
+  "items": [
+    {
+      "group": "Chat",
+      "file": "bin/ggml-base.dll",
+      "bytes": 889344,
+      "sha256": "71ECE3F497486A5CD3C08893039B0AE44A8EAE3833C157B7EF55E475BA3892C1",
+      "package": "llama",
+      "member": "ggml-base.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/ggml-cpu-alderlake.dll",
+      "bytes": 1544192,
+      "sha256": "3BCF7F7D7F01101E189CBB5758FC33AC9E0F3241D6F9134C1EE792B47077CF90",
+      "package": "llama",
+      "member": "ggml-cpu-alderlake.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/ggml-cpu-haswell.dll",
+      "bytes": 1551872,
+      "sha256": "F172CFFA8600ADE4D46D8C0EA403C5F3159B48D589202CFB058A6BEFD2355C77",
+      "package": "llama",
+      "member": "ggml-cpu-haswell.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/ggml-cpu-sse42.dll",
+      "bytes": 1012736,
+      "sha256": "4B80A936290EF3A493569C122AE7B0751CB56FD721640C9D70592A9F83A771D8",
+      "package": "llama",
+      "member": "ggml-cpu-sse42.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/ggml-cpu-x64.dll",
+      "bytes": 1000448,
+      "sha256": "D23CD00A3FE8EED14F99B91A73187F2D1E900D0DDFB8673780159D14E223D416",
+      "package": "llama",
+      "member": "ggml-cpu-x64.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/ggml.dll",
+      "bytes": 78848,
+      "sha256": "7E929A23A5C800668D81862AAD853286CF23C828651BF8ADFEF38567C85FD3D7",
+      "package": "llama",
+      "member": "ggml.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/libomp.dll",
+      "bytes": 856064,
+      "sha256": "1E4222F195D84E7355109D778E751DFE3C085E42C947F7FE3D7853181329DD40",
+      "package": "llama",
+      "member": "libomp.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/LICENSE-LLVM-OpenMP",
+      "bytes": 19741,
+      "sha256": "FDAD1758A9E1F9D5A81E18879B3406772115EDC92C24BFA36B70C654F325E8E4",
+      "package": "llama",
+      "member": "LICENSE-LLVM-OpenMP"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/llama-common.dll",
+      "bytes": 8876032,
+      "sha256": "953A9C36DB72F4EDC162A728EF9CB9B02DA7D85BBB0D1B0EAEB031A552361EBB",
+      "package": "llama",
+      "member": "llama-common.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/llama-completion-impl.dll",
+      "bytes": 142848,
+      "sha256": "B10E3CA0050FA1B18BA0D8F5F4710C85AF2AA19563C1FA562353D39FD71F54B7",
+      "package": "llama",
+      "member": "llama-completion-impl.dll"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/llama-completion.exe",
+      "bytes": 10240,
+      "sha256": "3BEA3A2ED9A75A57DAEB5148886D4811FE62D45F4D12D851750E0A0FCFCC995D",
+      "package": "llama",
+      "member": "llama-completion.exe"
+    },
+    {
+      "group": "Chat",
+      "file": "bin/llama.dll",
+      "bytes": 4456960,
+      "sha256": "626C7A7D36AF55E49EAFAFA7027006D3ACCE3514330BE559D9C49376D7251D8E",
+      "package": "llama",
+      "member": "llama.dll"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/LICENSE-silero.txt",
+      "bytes": 1075,
+      "sha256": "2E63E9A38B6E8FC0C7BC37CE174CACA1862870856C6DAF5697CFB785E925520B",
+      "package": "notice",
+      "member": "LICENSE-silero.txt"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/model.int8.onnx",
+      "bytes": 81828675,
+      "sha256": "3EF6C19369B912F7CAF3CEF8E545C5CCD1A33D9D7EC792A46668DC41C4B229EC",
+      "package": "para",
+      "member": ""
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/onnxruntime-LICENSE.txt",
+      "bytes": 1073,
+      "sha256": "2F07C72751AED99790B8A4869CF2311DF85A860B22DED05FA22803587A48922C",
+      "package": "notice",
+      "member": "onnxruntime-LICENSE.txt"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/onnxruntime-NOTICES.txt",
+      "bytes": 334795,
+      "sha256": "D8696258AFCF9DF7827A5E01D6B6D55EE9B461B4E82020F5F48242DEB9CC2270",
+      "package": "notice",
+      "member": "onnxruntime-NOTICES.txt"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/onnxruntime.dll",
+      "bytes": 17799168,
+      "sha256": "7F66F939A881BAF4F46A2216496798EDF4A1429878B646D12674AA62F27D8A25",
+      "package": "runtime",
+      "member": "runtimes/win-x64/native/onnxruntime.dll"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/README.md",
+      "bytes": 152,
+      "sha256": "D6AE99AC487417428A0685F518A52395580D3D204DA76B566A5EB20744D14A8D",
+      "package": "notice",
+      "member": "Paraformer-README.md"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/sherpa-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "package": "notice",
+      "member": "sherpa-LICENSE.txt"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/sherpa-onnx-c-api.dll",
+      "bytes": 5864960,
+      "sha256": "ED3560D8ABD22766F97C873C00E51701FA92BE2A2B9A20646E21A8CDE681FB6A",
+      "package": "runtime",
+      "member": "runtimes/win-x64/native/sherpa-onnx-c-api.dll"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/sherpa-onnx.dll",
+      "bytes": 56832,
+      "sha256": "07D1ECB38C5FD1FE066F6070D3436007B2704167B766D1231BF7F52F6999946B",
+      "package": "binding",
+      "member": "lib/net45/sherpa-onnx.dll"
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/silero_vad.onnx",
+      "bytes": 2327524,
+      "sha256": "2623A2953F6FF3D2C1E61740C6CDB7168133479B267DFEF114A4A3CC5BDD788F",
+      "package": "silero",
+      "member": ""
+    },
+    {
+      "group": "Hearing",
+      "file": "hearing/tokens.txt",
+      "bytes": 75352,
+      "sha256": "4B2D964E18B9CF139B473003B6698FB2ED9A2A5EC55B93DAA677B28F578897AA",
+      "package": "tokens",
+      "member": ""
+    },
+    {
+      "group": "Chat",
+      "file": "llama-LICENSE.txt",
+      "bytes": 1078,
+      "sha256": "94F29BBED6A22C35B992C5C6EBF0E7C92F13B836B90F36F461C9CF2F0F1D010D",
+      "package": "notice",
+      "member": "llama-LICENSE.txt"
+    },
+    {
+      "group": "Chat",
+      "file": "Qwen-LICENSE.txt",
+      "bytes": 11343,
+      "sha256": "832DD9E00A68DD83B3C3FB9F5588DAD7DCF337A0DB50F7D9483F310CD292E92E",
+      "package": "notice",
+      "member": "Qwen-LICENSE.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/date-zh.fst",
+      "bytes": 59154,
+      "sha256": "EB8AA079AE3CB81D8F4404992F39D61A0CB990947512B5B8D1E54D1F6980E718",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/date-zh.fst"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/Kokoro-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "package": "notice",
+      "member": "Kokoro-LICENSE.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/lexicon-us-en.txt",
+      "bytes": 5956885,
+      "sha256": "7DAAAB53A181BE9885B853A8582BF1838186317E5DADACBCEF9C426D6FA0DA14",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/lexicon-us-en.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/lexicon-zh.txt",
+      "bytes": 2120131,
+      "sha256": "FEA060803DB3E59193987F1A3436F56917BDA09F3B3595B6588E46AE60CEBF93",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/lexicon-zh.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/model.onnx",
+      "bytes": 325561476,
+      "sha256": "99DB0BC8FD0C5033D249FE922DB16768B71B4A6B26CFD93D206FBF66C76EFB5F",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/model.onnx"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/number-zh.fst",
+      "bytes": 64482,
+      "sha256": "743F402181FCFEBF76CC2F0546B71FA26476E626FBE4E460FB7B4C3A7A8BD5BD",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/number-zh.fst"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/onnxruntime-LICENSE.txt",
+      "bytes": 1073,
+      "sha256": "2F07C72751AED99790B8A4869CF2311DF85A860B22DED05FA22803587A48922C",
+      "package": "notice",
+      "member": "onnxruntime-LICENSE.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/onnxruntime-NOTICES.txt",
+      "bytes": 334795,
+      "sha256": "D8696258AFCF9DF7827A5E01D6B6D55EE9B461B4E82020F5F48242DEB9CC2270",
+      "package": "notice",
+      "member": "onnxruntime-NOTICES.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/onnxruntime.dll",
+      "bytes": 17799168,
+      "sha256": "7F66F939A881BAF4F46A2216496798EDF4A1429878B646D12674AA62F27D8A25",
+      "package": "runtime",
+      "member": "runtimes/win-x64/native/onnxruntime.dll"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/phone-zh.fst",
+      "bytes": 88630,
+      "sha256": "1AC2B6FA56B1442320C4DE7DB08353BAB8963A2B57F365EEBCDD3A2D3562F8D7",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/phone-zh.fst"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/sherpa-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "package": "notice",
+      "member": "sherpa-LICENSE.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/sherpa-onnx-c-api.dll",
+      "bytes": 5864960,
+      "sha256": "ED3560D8ABD22766F97C873C00E51701FA92BE2A2B9A20646E21A8CDE681FB6A",
+      "package": "runtime",
+      "member": "runtimes/win-x64/native/sherpa-onnx-c-api.dll"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/sherpa-onnx.dll",
+      "bytes": 56832,
+      "sha256": "07D1ECB38C5FD1FE066F6070D3436007B2704167B766D1231BF7F52F6999946B",
+      "package": "binding",
+      "member": "lib/net45/sherpa-onnx.dll"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/tokens.txt",
+      "bytes": 1111,
+      "sha256": "931AB2DF2400CD65D580A22402024C2347CED8AE9EA300E545144B1AACC48E14",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/tokens.txt"
+    },
+    {
+      "group": "Voice",
+      "file": "voice/voices.bin",
+      "bytes": 53790720,
+      "sha256": "E64A5A581D8C2A350D848F51C3121657CD83AA07ED6109172177345874A7244C",
+      "package": "kokoro",
+      "member": "kokoro-multi-lang-v1_1/voices.bin"
+    },
+    {
+      "group": "Chat",
+      "file": "xiaobai.gguf",
+      "bytes": 491400032,
+      "sha256": "74A4DA8C9FDBCD15BD1F6D01D621410D31C6FC00986F5EB687824E7B93D7A9DB",
+      "package": "qwen",
+      "member": ""
+    }
+  ]
+}

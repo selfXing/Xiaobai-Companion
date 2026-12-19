@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.cs text eol=lf
+*.png binary
+*.ico binary
+*.gif binary
+*.mp4 binary
+# Preserve exact upstream notice bytes checked by setup-local.ps1.
+licenses/optional/* -text -diff
