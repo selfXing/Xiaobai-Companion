@@ -314,9 +314,7 @@ internal sealed partial class ChatWindow
 
         if (kind != "TEXT")
           return;
-        string q = LiveFlow.Plain(text);
-        if (q == "结束与聊" || q == "结束雨聊" || q == "结束语音" || q == "结束语了" || q == "结束预聊" || q == "结束聊天" || q == "结束语料")
-          q = "结束语聊";
+        string q = LiveFlow.CommandKey(text);
         if (q == "小白听一下" || q == "小白停一停" || q == "小白请停一下" || q == "小白等一下" || q == "小白停下吧")
           q = "小白停一下";
         if (mode == 0 && (q == "小白呀" || q == "小白啊" || q == "小白在忙" || q == "小白子" || q == "小白在嘛"))

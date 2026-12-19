@@ -65,6 +65,16 @@ internal sealed class LiveFlow
     return Regex.Replace(s ?? "", @"[\s，。？！、,?!．\.~～：:]", "");
   }
 
+  // Only normalize a complete spoken command. Longer utterances such as
+  // "不要结束语聊" must remain ordinary dictation, including their negation.
+  internal static string CommandKey(string text)
+  {
+    string key = Plain(text);
+    if (Regex.IsMatch(key, @"\A(?:小白)?(?:结[束术](?:语聊|与聊|雨聊|语音|语了|预聊|聊天|语料)|退出语聊)\z"))
+      return "结束语聊";
+    return key;
+  }
+
   internal static bool Sensitive(string s)
   {
     return Regex.IsMatch(Plain(s), @"记住|忘记|忘掉|删[除掉]|清空|叫我|改名|购买|兑换|记忆|记得什么|记得我吗|我的约定|说过什么");
@@ -107,7 +117,7 @@ internal sealed class LiveFlow
 
   internal VoiceAction Result(string heard, float confidence, bool command, long now)
   {
-    string key = Plain(heard);
+    string key = CommandKey(heard);
     if (!Active || key.Length == 0)
       return VoiceAction.None;
     if (command && confidence >= .52f)
@@ -133,7 +143,7 @@ internal sealed class LiveFlow
 
     activeUntil = 0;
     partial = "";
-    if (Regex.IsMatch(key, "^(小白)?(退出语聊|结束语聊)$"))
+    if (key == "结束语聊")
       return VoiceAction.Exit;
     if (key == "取消这句" || key == "暂停听写")
       return VoiceAction.Cancel;
